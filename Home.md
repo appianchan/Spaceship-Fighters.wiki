@@ -10,6 +10,7 @@ will be able to put his or her name on the high score screen.
 
 ## Technologies and API used
 -Javascript
+
 -Canvas API will help me render graphics better than using just javascript. 
 
 ## MVP's
