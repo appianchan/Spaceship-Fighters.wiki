@@ -27,15 +27,15 @@ will be able to put his or her name on the high score screen.
 
 ## Day-by-Day
 1. Goals:
--understand how the canvas api works
--create the bare bones of the project(all files necessary for the project)
+* understand how the canvas api works
+* create the bare bones of the project(all files necessary for the project)
 2. Goals:
--Get my spaceship to shoot
--be able to render enemies
+* Get my spaceship to shoot
+* be able to render enemies
 3. Goals:
--show and calculate points properly
--be able to render the high score page
--end the day, can get at least the first level to work
+* show and calculate points properly
+* be able to render the high score page
+* end the day, can get at least the first level to work
 4. Extras:
--Add more stages to the game
--start on bonus features
+* Add more stages to the game
+* start on bonus features
